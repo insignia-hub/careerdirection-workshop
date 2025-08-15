@@ -1,560 +1,177 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Career Direction Workshop – ورشة تحديد المسار المهني</title>
-  <style>
-    :root{
-      --bg:#ffffff; --ink:#0a0a0a; --muted:#555; --brand:#2563eb; --accent:#0ea5e9;
-      --card:#f8fafc; --border:#e5e7eb;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Direction Workshop – Participant Workbook</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0; padding: 0;
+        background: #f9f9f9;
+        color: #333;
+        line-height: 1.6;
     }
-    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    header{padding:28px 20px;background:linear-gradient(90deg,var(--brand),var(--accent));color:#fff}
-    header h1{margin:0 0 6px 0;font-size:28px}
-    header p{margin:0;font-size:14px;opacity:.95}
-    nav{display:flex;gap:14px;flex-wrap:wrap;padding:12px 20px;border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:10}
-    nav a{padding:8px 10px;border:1px solid var(--border);border-radius:10px;text-decoration:none;color:var(--brand);font-weight:600;font-size:13px;background:#fff}
-    section{padding:26px 20px;max-width:1100px;margin:0 auto}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin:14px 0}
-    h2{margin-top:0}
-    .bi{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-    .bi .col{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px}
-    .bi h3{margin-top:0}
-    .small{font-size:13px;color:var(--muted)}
-    .list-clean{margin:0;padding-left:18px}
-    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--border);text-decoration:none;background:#fff;color:var(--brand);font-weight:700}
-    .anchor{scroll-margin-top:90px}
-    .rtl{direction:rtl;text-align:right}
-    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
-    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-    @media (max-width:900px){
-      .bi,.two-col{grid-template-columns:1fr}
-      nav{position:static}
+    header {
+        background: #004d7a;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
     }
-    details{background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px;margin:10px 0}
-    summary{cursor:pointer;font-weight:700}
-    footer{padding:30px 20px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
-    .kbd{border:1px solid var(--border);border-bottom-width:2px;border-radius:6px;padding:2px 6px;background:#fff}
-  </style>
+    header h1 { margin: 0; font-size: 1.8em; }
+    nav {
+        background: #0074a2;
+        padding: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 5px 10px;
+        padding: 5px 10px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 4px;
+    }
+    nav a:hover { background: rgba(255,255,255,0.3); }
+    section {
+        background: #fff;
+        margin: 20px auto;
+        padding: 20px;
+        max-width: 1000px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+        color: #004d7a;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 5px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+    table, th, td {
+        border: 1px solid #ddd;
+    }
+    th, td {
+        padding: 10px;
+        vertical-align: top;
+    }
+    th {
+        background: #f1f1f1;
+        text-align: left;
+    }
+    @media (max-width: 700px) {
+        table, tbody, tr, td, th {
+            display: block;
+            width: 100%;
+        }
+        th { background: #eaeaea; }
+        td { border-top: none; }
+    }
+</style>
 </head>
 <body>
-  <header class="anchor" id="home">
-    <h1>Career Direction Workshop – ورشة تحديد المسار المهني</h1>
-    <p>A practical bilingual online workbook for fresh graduates and job seekers — كتيّب عمل تفاعلي ثنائي اللغة للخريجين الجدد وطالبي العمل</p>
-  </header>
 
-  <nav>
-    <a href="#home">Home / الرئيسية</a>
-    <a href="#agenda">Agenda & Objectives / الأجندة والأهداف</a>
-    <a href="#m1">Module 1 – Resume / الوحدة ١ – السيرة الذاتية</a>
-    <a href="#m2">Module 2 – LinkedIn / الوحدة ٢ – لينكدإن</a>
-    <a href="#m3">Module 3 – Applications / الوحدة ٣ – التقديمات</a>
-    <a href="#m4">Module 4 – Interviews / الوحدة ٤ – المقابلات</a>
-    <a href="#m5">Module 5 – AI Tools / الوحدة ٥ – الذكاء الاصطناعي</a>
-    <a href="#resources">Resources / الموارد</a>
-    <a href="#feedback">Feedback / التقييم</a>
-    <a href="#contact">Contact / تواصل</a>
-  </nav>
+<header>
+    <h1>Career Direction Workshop – Participant Workbook<br>دليل المشاركين – ورشة تحديد المسار المهني</h1>
+</header>
 
-  <!-- HOME / WELCOME -->
-  <section class="anchor" id="welcome">
-    <div class="bi">
-      <div class="col">
-        <h2>Welcome</h2>
-        <p>Welcome to the Career Direction Workshop Portal. This site is your bilingual workbook. Navigate through the modules, read the concepts, and complete the embedded activities. You can embed Google Docs/Forms in each section inside Google Sites, or use this HTML as a standalone micro-site.</p>
-        <p><a class="btn" href="#agenda">Start with the agenda →</a></p>
-      </div>
-      <div class="col rtl">
-        <h2>مرحبًا</h2>
-        <p>مرحبًا بك في بوابة ورشة تحديد المسار المهني. هذا الموقع هو كتيّبك التفاعلي باللغتين. انتقل بين الوحدات، واقرأ المفاهيم، وأكمل الأنشطة المدمجة. يمكنك تضمين مستندات/نماذج Google داخل صفحات Google Sites، أو استخدام هذا الملف كصفحة مستقلة.</p>
-        <p><a class="btn" href="#agenda">ابدأ بالأجندة ←</a></p>
-      </div>
-    </div>
-  </section>
+<nav>
+    <a href="#section1">Resume Writing</a>
+    <a href="#section2">Goal Setting</a>
+    <a href="#section3">LinkedIn & Branding</a>
+    <a href="#section4">Applications</a>
+    <a href="#section5">Interviews</a>
+    <a href="#section6">AI for Job Search</a>
+</nav>
 
-  <!-- AGENDA & OBJECTIVES -->
-  <section class="anchor" id="agenda">
-    <h2>Agenda & Objectives — الأجندة والأهداف</h2>
-    <div class="two-col">
-      <div class="card">
-        <h3>Agenda (EN)</h3>
-        <ul class="list-clean">
-          <li>09:00–09:15 Welcome & Overview</li>
-          <li>09:15–10:45 Module 1: Resume Writing Mastery</li>
-          <li>10:45–11:00 Break</li>
-          <li>11:00–11:30 Career Goals & 90-Day Plan</li>
-          <li>11:30–12:30 Module 2: LinkedIn & Personal Branding</li>
-          <li>12:30–13:00 Online Presence & Digital Footprint</li>
-          <li>13:00–14:00 Lunch</li>
-          <li>14:00–14:30 Networking & Hidden Job Market</li>
-          <li>14:30–15:15 Module 3: Job Application via Email</li>
-          <li>15:15–15:45 Cover Letter Writing</li>
-          <li>15:45–16:00 Break</li>
-          <li>16:00–17:30 Module 4: Interview Skills</li>
-          <li>17:30–18:00 Salary Negotiation Basics</li>
-          <li>18:00–18:45 Module 5: Leveraging AI for Job Search</li>
-          <li>18:45–19:00 Wrap-up & Feedback</li>
-        </ul>
-      </div>
-      <div class="card rtl">
-        <h3>الأجندة (AR)</h3>
-        <ul class="list-clean">
-          <li>09:00–09:15 ترحيب ونبذة عامة</li>
-          <li>09:15–10:45 الوحدة ١: إتقان كتابة السيرة الذاتية</li>
-          <li>10:45–11:00 استراحة</li>
-          <li>11:00–11:30 الأهداف المهنية وخطة 90 يوم</li>
-          <li>11:30–12:30 الوحدة ٢: لينكدإن وبناء العلامة الشخصية</li>
-          <li>12:30–13:00 التواجد الرقمي والبصمة الإلكترونية</li>
-          <li>13:00–14:00 غداء</li>
-          <li>14:00–14:30 التواصل وسوق العمل الخفي</li>
-          <li>14:30–15:15 الوحدة ٣: التقديم عبر البريد الإلكتروني</li>
-          <li>15:15–15:45 كتابة خطاب التعريف (Cover Letter)</li>
-          <li>15:45–16:00 استراحة</li>
-          <li>16:00–17:30 الوحدة ٤: مهارات المقابلة</li>
-          <li>17:30–18:00 أساسيات التفاوض على الراتب</li>
-          <li>18:00–18:45 الوحدة ٥: توظيف الذكاء الاصطناعي في البحث عن وظيفة</li>
-          <li>18:45–19:00 ختام وتقييم</li>
-        </ul>
-      </div>
-    </div>
+<section id="section1">
+    <h2>Section 1 – Resume Writing Mastery / إتقان كتابة السيرة الذاتية</h2>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>ATS & Recruiter-Friendly Resume Checklist<br>Format & Layout:<br>☐ Clear, simple layout<br>☐ Consistent font size 10–12 pt<br>☐ No spelling or grammar errors<br>Content:<br>☐ Name & contact info at top<br>☐ Strong summary statement<br>☐ Skills section with keywords<br>☐ Reverse chronological experience<br>☐ Education & certifications<br>☐ Action verbs in bullet points<br>ATS Optimization:<br>☐ Keywords match job description<br>☐ No unnecessary abbreviations<br>☐ Standard section headings<br>Impact:<br>☐ Achievement-based bullets<br>☐ STAR method used</td>
+            <td>قائمة التحقق للسيرة الذاتية المتوافقة مع أنظمة التوظيف (ATS) وجاذبة لمسؤولي التوظيف<br>التنسيق والشكل:<br>☐ تصميم بسيط وواضح<br>☐ حجم خط ثابت بين 10–12<br>☐ خلو من الأخطاء الإملائية أو النحوية<br>المحتوى:<br>☐ الاسم وبيانات الاتصال في الأعلى<br>☐ ملخص قوي وواضح<br>☐ قسم المهارات مع الكلمات المفتاحية<br>☐ الخبرات بترتيب زمني عكسي<br>☐ المؤهلات والشهادات<br>☐ نقاط خبرة تبدأ بأفعال قوية<br>تحسين للـ ATS:<br>☐ الكلمات المفتاحية تطابق وصف الوظيفة<br>☐ عدم استخدام اختصارات غير ضرورية<br>☐ استخدام عناوين أقسام قياسية<br>الأثر:<br>☐ نقاط خبرة مبنية على الإنجازات<br>☐ استخدام أسلوب STAR</td>
+        </tr>
+    </table>
 
-    <div class="two-col">
-      <div class="card">
-        <h3>Workshop Objectives (EN)</h3>
-        <ul class="list-clean">
-          <li>Write ATS-friendly, achievement-based resumes.</li>
-          <li>Set SMART career goals and build a 90-day plan.</li>
-          <li>Optimize LinkedIn & online presence.</li>
-          <li>Master interviews and salary negotiation basics.</li>
-          <li>Leverage AI to accelerate job search.</li>
-        </ul>
-      </div>
-      <div class="card rtl">
-        <h3>أهداف الورشة (AR)</h3>
-        <ul class="list-clean">
-          <li>كتابة سيرة ذاتية متوافقة مع أنظمة التوظيف ومبنية على الإنجازات.</li>
-          <li>تحديد أهداف SMART ووضع خطة 90 يوم.</li>
-          <li>تحسين ملف لينكدإن والحضور الرقمي.</li>
-          <li>إتقان المقابلات وأساسيات التفاوض على الراتب.</li>
-          <li>استثمار أدوات الذكاء الاصطناعي لتسريع البحث عن وظيفة.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    <h3>STAR Method Worksheet / ورقة عمل أسلوب STAR</h3>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>S – Situation: Context of the task<br>T – Task: What you needed to achieve<br>A – Action: What you did<br>R – Result: Measurable outcome<br>Example: Increased monthly sales by 15% in 6 months through launching a customer referral program.<br>Your Turn: Fill in for one of your achievements.</td>
+            <td>S – الموقف: خلفية أو سياق المهمة<br>T – المهمة: ما المطلوب تحقيقه<br>A – الإجراء: ما قمت به<br>R – النتيجة: النتيجة القابلة للقياس<br>مثال: زيادة المبيعات الشهرية بنسبة 15٪ خلال 6 أشهر عبر إطلاق برنامج إحالة العملاء.<br>دورك الآن: املأ البيانات لأحد إنجازاتك.</td>
+        </tr>
+    </table>
+</section>
 
-  <!-- MODULE 1: RESUME -->
-  <section class="anchor" id="m1">
-    <h2>Module 1 – Resume Writing Mastery — الوحدة ١ – إتقان كتابة السيرة الذاتية</h2>
-    <div class="bi">
-      <div class="col">
-        <h3>Key Points (EN)</h3>
-        <ul class="list-clean">
-          <li>Recruiter expectations & ATS scanning</li>
-          <li>Keyword optimization mapped to job descriptions</li>
-          <li>Achievement vs. task bullets (use STAR)</li>
-        </ul>
-        <div class="card">
-          <h4>Activity: STAR Bullet Upgrade</h4>
-          <ol class="list-clean">
-            <li>Pick one bullet from your CV.</li>
-            <li>Rewrite it using <span class="mono">S</span>ituation, <span class="mono">T</span>ask, <span class="mono">A</span>ction, <span class="mono">R</span>esult.</li>
-            <li>Peer-review using the checklist.</li>
-          </ol>
-          <p class="small">Embed a Google Form here to collect each participant’s STAR bullet.<br>
-          <span class="mono">[Embed Placeholder → Google Form: STAR Bullet Submission]</span></p>
-        </div>
-        <details>
-          <summary>ATS-Friendly Resume Checklist (EN)</summary>
-          <ul class="list-clean">
-            <li>Simple layout, standard headings</li>
-            <li>Contact info + LinkedIn at top</li>
-            <li>Keyword-rich skills & experience</li>
-            <li>Achievement-based bullets with metrics</li>
-          </ul>
-        </details>
-      </div>
-      <div class="col rtl">
-        <h3>نِقاط أساسية (AR)</h3>
-        <ul class="list-clean">
-          <li>توقعات مسؤولي التوظيف وآلية مسح أنظمة التوظيف (ATS)</li>
-          <li>تحسين الكلمات المفتاحية بما يطابق وصف الوظيفة</li>
-          <li>التمييز بين نقاط المهام ونقاط الإنجازات (باستخدام STAR)</li>
-        </ul>
-        <div class="card">
-          <h4>نشاط: ترقية جملة الخبرة بأسلوب STAR</h4>
-          <ol class="list-clean">
-            <li>اختر نقطة خبرة من سيرتك الذاتية.</li>
-            <li>أعد صياغتها باستخدام <span class="mono">الموقف/المهمة/الإجراء/النتيجة</span>.</li>
-            <li>مراجعة أقران باستخدام قائمة التحقق.</li>
-          </ol>
-          <p class="small">ضمّن هنا نموذج Google لجمع جُمل STAR من المشاركين.<br>
-          <span class="mono">[مكان التضمين → نموذج Google: إرسال جملة STAR]</span></p>
-        </div>
-        <details class="rtl">
-          <summary>قائمة التحقق للسيرة الذاتية المتوافقة مع ATS</summary>
-          <ul class="list-clean">
-            <li>تنسيق بسيط وعناوين قياسية</li>
-            <li>بيانات الاتصال + لينكدإن في الأعلى</li>
-            <li>خبرات ومهارات غنية بالكلمات المفتاحية</li>
-            <li>نقاط إنجاز قابلة للقياس</li>
-          </ul>
-        </details>
-      </div>
-    </div>
+<section id="section2">
+    <h2>Section 2 – Career Goal Setting & Personal Development / تحديد الأهداف المهنية والتطوير الشخصي</h2>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>Self-Assessment:<br>Strengths: __________<br>Interests: __________<br>Values: __________<br>Skills to develop: __________<br>SMART Goal Example: “I will secure a marketing coordinator role in a tech company within 3 months by applying to 10 targeted job postings weekly and attending 2 networking events per month.”</td>
+            <td>التقييم الذاتي:<br>نقاط القوة: __________<br>الاهتمامات: __________<br>القيم: __________<br>المهارات المطلوب تطويرها: __________<br>مثال لهدف SMART: "سأحصل على وظيفة منسق تسويق في شركة تقنية خلال 3 أشهر عبر التقديم على 10 وظائف مستهدفة أسبوعياً وحضور فعاليتي تواصل شهرياً."</td>
+        </tr>
+    </table>
+</section>
 
-    <div class="two-col">
-      <div class="card">
-        <h4>Career Goals & 90-Day Plan (EN)</h4>
-        <ul class="list-clean">
-          <li>Self-assessment: strengths, interests, values</li>
-          <li>Set SMART goals</li>
-          <li>Build a 90-day plan (applications, networking, learning)</li>
-        </ul>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Doc/Sheet: 90-Day Plan Template]</span></p>
-      </div>
-      <div class="card rtl">
-        <h4>الأهداف المهنية وخطة 90 يوم (AR)</h4>
-        <ul class="list-clean">
-          <li>تقييم ذاتي: نقاط القوة، الاهتمامات، القيم</li>
-          <li>أهداف SMART واضحة</li>
-          <li>خطة 90 يوم (تقديمات، تواصل، تعلم)</li>
-        </ul>
-        <p class="small"><span class="mono">[مكان التضمين → مستند/جدول Google: قالب خطة 90 يوم]</span></p>
-      </div>
-    </div>
-  </section>
+<section id="section3">
+    <h2>Section 3 – LinkedIn & Personal Branding / لينكدإن وبناء العلامة الشخصية</h2>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>LinkedIn Optimization Checklist:<br>☐ Professional photo<br>☐ Headline includes role + key skill + value<br>☐ About section tells your story & value<br>☐ 5–10 key skills endorsed<br>☐ Experience matches resume</td>
+            <td>قائمة تحسين ملف لينكدإن:<br>☐ صورة احترافية<br>☐ العنوان يحتوي على الوظيفة + مهارة أساسية + قيمة مضافة<br>☐ قسم "نبذة" يروي قصتك وقيمتك<br>☐ 5–10 مهارات رئيسية موصى بها<br>☐ الخبرات متطابقة مع السيرة الذاتية</td>
+        </tr>
+    </table>
 
-  <!-- MODULE 2: LINKEDIN & BRANDING -->
-  <section class="anchor" id="m2">
-    <h2>Module 2 – LinkedIn & Personal Branding — الوحدة ٢ – لينكدإن والعلامة الشخصية</h2>
-    <div class="bi">
-      <div class="col">
-        <h3>Key Points (EN)</h3>
-        <ul class="list-clean">
-          <li>Craft a magnetic headline (role + key skill + value)</li>
-          <li>About section: story, proof, call to action</li>
-          <li>Add and order top skills strategically</li>
-        </ul>
-        <div class="card">
-          <h4>Live Edit Activity</h4>
-          <p>Update your headline and About section using the checklist. Ask a peer for feedback.</p>
-          <p class="small"><span class="mono">[Embed Placeholder → Google Doc: LinkedIn Optimization Checklist]</span></p>
-        </div>
-        <details>
-          <summary>Headline Examples (EN)</summary>
-          <ul class="list-clean">
-            <li>Junior Data Analyst | SQL • Excel • Power BI | Turning data into decisions</li>
-            <li>Marketing Graduate | Performance Ads & Copywriting | Growth-minded</li>
-          </ul>
-        </details>
-      </div>
-      <div class="col rtl">
-        <h3>نِقاط أساسية (AR)</h3>
-        <ul class="list-clean">
-          <li>صياغة عنوان جذاب (المسمى + مهارة أساسية + قيمة)</li>
-          <li>قسم "نبذة": قصة مختصرة، أدلة، دعوة لاتخاذ إجراء</li>
-          <li>إضافة وترتيب المهارات بشكل استراتيجي</li>
-        </ul>
-        <div class="card">
-          <h4>نشاط تحرير مباشر</h4>
-          <p>حدّث العنوان وقسم "نبذة" مستخدمًا قائمة التحقق. اطلب تغذية راجعة من زميل.</p>
-          <p class="small"><span class="mono">[مكان التضمين → مستند Google: قائمة تحسين لينكدإن]</span></p>
-        </div>
-        <details class="rtl">
-          <summary>أمثلة لعناوين</summary>
-          <ul class="list-clean">
-            <li>محلل بيانات مبتدئ | SQL • Excel • Power BI | أحوّل البيانات لقرارات</li>
-            <li>خريج تسويق | إعلانات مدفوعة وكتابة محتوى | عقلية نمو</li>
-          </ul>
-        </details>
-      </div>
-    </div>
+    <h3>Elevator Pitch Template / نموذج عرض المصعد الذاتي</h3>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>Formula: Who you are + What you do + Value you bring + Goal<br>Example: “I’m Sarah, a recent business graduate passionate about digital marketing. During my internship, I increased a brand’s Instagram engagement by 40%. I’m now looking to join a creative agency where I can bring fresh ideas and measurable results.”</td>
+            <td>الصيغة: من أنت + ما تقوم به + القيمة التي تقدمها + الهدف<br>مثال: "أنا سارة، خريجة إدارة أعمال شغوفة بالتسويق الرقمي. خلال فترة تدريبي، رفعت تفاعل علامة تجارية على إنستغرام بنسبة 40٪. أبحث الآن عن فرصة في وكالة إبداعية لأقدم أفكاراً جديدة ونتائج ملموسة."</td>
+        </tr>
+    </table>
+</section>
 
-    <div class="two-col">
-      <div class="card">
-        <h4>Online Presence & Digital Footprint (EN)</h4>
-        <ul class="list-clean">
-          <li>Audit what Google shows for your name</li>
-          <li>Clean social media & privacy settings</li>
-          <li>Create a simple portfolio (for creative/tech)</li>
-        </ul>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Form: Self-Google Audit]</span></p>
-      </div>
-      <div class="card rtl">
-        <h4>الحضور الرقمي والبصمة الإلكترونية (AR)</h4>
-        <ul class="list-clean">
-          <li>مراجعة نتائج البحث عن اسمك في Google</li>
-          <li>تنظيف حسابات التواصل وإعدادات الخصوصية</li>
-          <li>إنشاء معرض أعمال بسيط (للمجالات الإبداعية/التقنية)</li>
-        </ul>
-        <p class="small"><span class="mono">[مكان التضمين → نموذج Google: تدقيق البصمة الرقمية]</span></p>
-      </div>
-    </div>
+<section id="section4">
+    <h2>Section 4 – Job Applications & Cover Letters / التقديم على الوظائف وخطابات التعريف</h2>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>Job Application Email Template:<br>Subject: Application for [Position] – [Your Name]<br>Dear [Hiring Manager], …</td>
+            <td>نموذج بريد إلكتروني للتقديم على وظيفة:<br>الموضوع: طلب توظيف لوظيفة [المسمى الوظيفي] – [اسمك]<br>عزيزي/عزيزتي [اسم المدير]، …</td>
+        </tr>
+    </table>
+</section>
 
-    <div class="two-col">
-      <div class="card">
-        <h4>Networking & Hidden Job Market (EN)</h4>
-        <p>Craft a 30-second elevator pitch and practice with peers.</p>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Doc: Elevator Pitch Template]</span></p>
-      </div>
-      <div class="card rtl">
-        <h4>التواصل وسوق العمل الخفي (AR)</h4>
-        <p>اصنع عرضًا ذاتيًا مدته 30 ثانية وتدرّب مع الزملاء.</p>
-        <p class="small"><span class="mono">[مكان التضمين → مستند Google: نموذج عرض المصعد]</span></p>
-      </div>
-    </div>
-  </section>
+<section id="section5">
+    <h2>Section 5 – Interview Skills & Salary Negotiation / مهارات المقابلة والتفاوض على الراتب</h2>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>STAR in Interviews:<br>Common Questions: Tell me about yourself, Why should we hire you, etc.<br>Salary Phrases: “Is there flexibility in the offer?”</td>
+            <td>استخدام STAR في المقابلات:<br>أسئلة شائعة: حدثني عن نفسك، لماذا يجب أن نوظفك، إلخ.<br>عبارات للتفاوض: "هل هناك مرونة في العرض؟"</td>
+        </tr>
+    </table>
+</section>
 
-  <!-- MODULE 3: APPLICATIONS (EMAIL + COVER LETTER) -->
-  <section class="anchor" id="m3">
-    <h2>Module 3 – Job Applications (Email & Cover Letter) — الوحدة ٣ – التقديمات (البريد وخطاب التعريف)</h2>
-    <div class="bi">
-      <div class="col">
-        <h3>Email Applications (EN)</h3>
-        <p><strong>Objective:</strong> write professional job-application emails (subject, tone, attachments).</p>
-        <details>
-          <summary>Email Template</summary>
-          <pre class="mono">Subject: Application for [Position Title] – [Your Name]
+<section id="section6">
+    <h2>Section 6 – AI for Job Search / استخدام الذكاء الاصطناعي في البحث عن وظيفة</h2>
+    <table>
+        <tr><th>English</th><th>العربية</th></tr>
+        <tr>
+            <td>Prompt for Resume Tailoring: “Rewrite my resume to match this job description: [paste job ad]”<br>Prompt for Interview Prep: “Generate 10 interview questions based on this job description…”</td>
+            <td>أمر لتخصيص السيرة الذاتية: "أعد كتابة سيرتي الذاتية لتتناسب مع هذا الوصف الوظيفي: [ضع الإعلان]"<br>أمر للتحضير للمقابلة: "أنشئ 10 أسئلة مقابلة بناءً على هذا الوصف الوظيفي..."</td>
+        </tr>
+    </table>
+</section>
 
-Dear [Hiring Manager Name],
-
-I’m applying for the [Position Title] at [Company]. With experience in [skills/experience], I can contribute to [team/value].
-Please find my resume and cover letter attached. I’d welcome the opportunity to discuss further.
-
-Best regards,
-[Name] · [Phone] · [Email] · [LinkedIn]</pre>
-        </details>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Form: Email Draft Submission]</span></p>
-      </div>
-      <div class="col rtl">
-        <h3>التقديم عبر البريد الإلكتروني (AR)</h3>
-        <p><strong>الهدف:</strong> كتابة بريد احترافي للتقديم (الموضوع، النبرة، المرفقات).</p>
-        <details class="rtl">
-          <summary>نموذج بريد</summary>
-          <pre class="mono">الموضوع: طلب توظيف لوظيفة [المسمى] – [اسمك]
-
-عزيزي/عزيزتي [اسم المدير]،
-
-أتقدّم لوظيفة [المسمى الوظيفي] لدى [الشركة]. لدي خبرة في [مهارات/خبرات] وأستطيع الإضافة إلى [الفريق/القيمة].
-أرفقت سيرتي الذاتية وخطاب التعريف. يسعدني مناقشة ملاءمتي للدور.
-
-مع خالص التحية،
-[الاسم] · [الهاتف] · [البريد] · [لينكدإن]</pre>
-        </details>
-        <p class="small"><span class="mono">[مكان التضمين → نموذج Google: إرسال مسودة البريد]</span></p>
-      </div>
-    </div>
-
-    <div class="two-col">
-      <div class="card">
-        <h4>Cover Letter (EN)</h4>
-        <ul class="list-clean">
-          <li>Opening: why this role & company</li>
-          <li>Middle: link your skills to needs (1–2 examples)</li>
-          <li>Closing: call to action</li>
-        </ul>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Doc: Cover Letter Template]</span></p>
-      </div>
-      <div class="card rtl">
-        <h4>خطاب التعريف (AR)</h4>
-        <ul class="list-clean">
-          <li>الافتتاح: لماذا هذا الدور وهذه الشركة</li>
-          <li>المتن: ربط مهاراتك باحتياجاتهم (١–٢ مثال)</li>
-          <li>الخاتمة: دعوة لاتخاذ إجراء</li>
-        </ul>
-        <p class="small"><span class="mono">[مكان التضمين → مستند Google: قالب خطاب التعريف]</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- MODULE 4: INTERVIEWS & NEGOTIATION -->
-  <section class="anchor" id="m4">
-    <h2>Module 4 – Interview Skills & Salary Negotiation — الوحدة ٤ – مهارات المقابلة والتفاوض على الراتب</h2>
-    <div class="bi">
-      <div class="col">
-        <h3>Interview Skills (EN)</h3>
-        <ul class="list-clean">
-          <li>Open strong: “Tell me about yourself”</li>
-          <li>Answer behaviorals with STAR</li>
-          <li>Body language & tone</li>
-        </ul>
-        <details>
-          <summary>Common Questions (EN)</summary>
-          <ul class="list-clean">
-            <li>Tell me about yourself.</li>
-            <li>Why should we hire you?</li>
-            <li>Describe a challenge and how you handled it.</li>
-            <li>Where do you see yourself in 5 years?</li>
-          </ul>
-        </details>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Form: Mock Interview Responses]</span></p>
-      </div>
-      <div class="col rtl">
-        <h3>مهارات المقابلة (AR)</h3>
-        <ul class="list-clean">
-          <li>بداية قوية: "حدثني عن نفسك"</li>
-          <li>إجابات سلوكية باستخدام STAR</li>
-          <li>لغة الجسد ونبرة الصوت</li>
-        </ul>
-        <details class="rtl">
-          <summary>أسئلة شائعة (AR)</summary>
-          <ul class="list-clean">
-            <li>حدثني عن نفسك.</li>
-            <li>لماذا يجب أن نوظفك؟</li>
-            <li>صف تحديًا وكيف تعاملت معه.</li>
-            <li>أين ترى نفسك خلال 5 سنوات؟</li>
-          </ul>
-        </details>
-        <p class="small"><span class="mono">[مكان التضمين → نموذج Google: إجابات المقابلة التجريبية]</span></p>
-      </div>
-    </div>
-
-    <div class="two-col">
-      <div class="card">
-        <h4>Salary Negotiation (EN)</h4>
-        <ul class="list-clean">
-          <li>When to discuss compensation</li>
-          <li>Research market ranges</li>
-          <li>Polite negotiation phrases</li>
-        </ul>
-        <details>
-          <summary>Sample Phrases</summary>
-          <ul class="list-clean">
-            <li>“Is there flexibility in the offer?”</li>
-            <li>“Based on my research, I was targeting …”</li>
-          </ul>
-        </details>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Form: Negotiation Role-Play]</span></p>
-      </div>
-      <div class="card rtl">
-        <h4>التفاوض على الراتب (AR)</h4>
-        <ul class="list-clean">
-          <li>متى تناقش التعويضات</li>
-          <li>بحث نطاقات السوق</li>
-          <li>عبارات تفاوض لبقة</li>
-        </ul>
-        <details class="rtl">
-          <summary>عبارات نموذجية</summary>
-          <ul class="list-clean">
-            <li>“هل هناك مرونة في العرض؟”</li>
-            <li>“بناءً على بحثي، كنت أستهدف …”</li>
-          </ul>
-        </details>
-        <p class="small"><span class="mono">[مكان التضمين → نموذج Google: تمثيل تفاوضي]</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- MODULE 5: AI FOR JOB SEARCH -->
-  <section class="anchor" id="m5">
-    <h2>Module 5 – Leveraging AI for Job Search — الوحدة ٥ – توظيف الذكاء الاصطناعي في البحث عن وظيفة</h2>
-    <div class="bi">
-      <div class="col">
-        <h3>Key Uses (EN)</h3>
-        <ul class="list-clean">
-          <li>Tailor resumes & cover letters to job ads</li>
-          <li>Generate mock interview questions</li>
-          <li>Automate job alerts & keyword research</li>
-        </ul>
-        <details>
-          <summary>Prompts (EN)</summary>
-          <ul class="list-clean">
-            <li>“Rewrite my resume to match this job description: [paste JD]. Keep it ATS-friendly.”</li>
-            <li>“Write a 3-paragraph cover letter linking my skills in [X] and [Y] to this role: [paste JD].”</li>
-            <li>“Generate 10 behavioral interview questions based on this JD and suggest STAR-based answers.”</li>
-          </ul>
-        </details>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Doc: AI Prompt Guide]</span></p>
-      </div>
-      <div class="col rtl">
-        <h3>استخدامات رئيسية (AR)</h3>
-        <ul class="list-clean">
-          <li>تخصيص السيرة الذاتية وخطاب التعريف وفقًا لإعلان الوظيفة</li>
-          <li>إنشاء أسئلة مقابلة تجريبية</li>
-          <li>أتمتة تنبيهات الوظائف وبحث الكلمات المفتاحية</li>
-        </ul>
-        <details class="rtl">
-          <summary>أوامر جاهزة (AR)</summary>
-          <ul class="list-clean">
-            <li>“أعد كتابة سيرتي لتطابق هذا الوصف الوظيفي: [ضع الإعلان]. مع الحفاظ على توافقها مع ATS.”</li>
-            <li>“اكتب خطاب تعريف من 3 فقرات يربط مهاراتي في [س] و[ص] بهذا الدور: [ضع الإعلان].”</li>
-            <li>“أنشئ 10 أسئلة مقابلة سلوكية بناءً على هذا الإعلان وقدّم إجابات بأسلوب STAR.”</li>
-          </ul>
-        </details>
-        <p class="small"><span class="mono">[مكان التضمين → مستند Google: دليل أوامر الذكاء الاصطناعي]</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- RESOURCES -->
-  <section class="anchor" id="resources">
-    <h2>Resources — الموارد</h2>
-    <div class="two-col">
-      <div class="card">
-        <h3>Downloads (EN)</h3>
-        <ul class="list-clean">
-          <li>Resume Checklist (PDF/DOC)</li>
-          <li>STAR Worksheet</li>
-          <li>LinkedIn Optimization Checklist</li>
-          <li>90-Day Plan Template</li>
-          <li>Elevator Pitch Template</li>
-          <li>Cover Letter Template</li>
-          <li>Interview Questions Bank</li>
-        </ul>
-        <p class="small"><span class="mono">[Embed Placeholders → Google Drive files or Docs/Slides]</span></p>
-      </div>
-      <div class="card rtl">
-        <h3>تحميلات (AR)</h3>
-        <ul class="list-clean">
-          <li>قائمة التحقق للسيرة الذاتية</li>
-          <li>ورقة عمل STAR</li>
-          <li>قائمة تحسين لينكدإن</li>
-          <li>قالب خطة 90 يوم</li>
-          <li>نموذج عرض المصعد</li>
-          <li>قالب خطاب التعريف</li>
-          <li>بنك أسئلة المقابلات</li>
-        </ul>
-        <p class="small"><span class="mono">[أماكن التضمين → ملفات Google Drive أو مستندات/عروض]</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEEDBACK -->
-  <section class="anchor" id="feedback">
-    <h2>Feedback & Completion — التقييم والإنهاء</h2>
-    <div class="bi">
-      <div class="col">
-        <p>Please complete the feedback form to help us improve. You will receive a copy of your responses by email if enabled.</p>
-        <p class="small"><span class="mono">[Embed Placeholder → Google Form: Workshop Feedback]</span></p>
-      </div>
-      <div class="col rtl">
-        <p>يرجى إكمال نموذج التقييم لمساعدتنا على التحسين. ستصلك نسخة من إجاباتك عبر البريد إذا فُعّل ذلك.</p>
-        <p class="small"><span class="mono">[مكان التضمين → نموذج Google: تقييم الورشة]</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="anchor" id="contact">
-    <h2>Contact — تواصل</h2>
-    <div class="bi">
-      <div class="col">
-        <p><strong>Trainer:</strong> Your Name</p>
-        <p><strong>Email:</strong> your@email.com · <strong>WhatsApp:</strong> +20-XXX-XXX-XXXX</p>
-        <p class="small">Tip: You can embed a simple Google Form here for questions during/after the workshop.</p>
-      </div>
-      <div class="col rtl">
-        <p><strong>المدرّب:</strong> اسمك</p>
-        <p><strong>البريد:</strong> your@email.com · <strong>واتساب:</strong> ‎+20-XXX-XXX-XXXX</p>
-        <p class="small">ملاحظة: يمكنك تضمين نموذج Google بسيط هنا لتلقّي الأسئلة أثناء/بعد الورشة.</p>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <p>© Career Direction Workshop. Bilingual template for Google Sites. You may copy & adapt.</p>
-  </footer>
 </body>
 </html>
